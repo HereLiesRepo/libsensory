@@ -35,7 +35,7 @@ The library is C99 and has no runtime dependency beyond the C standard library. 
 3. A device-specific renderer maps it into visual, audio, haptic, or combined cues.
 4. Optional calibration measures task performance and tunes a user's rendering profile. It does not infer or label a person's neurological capacity.
 
-See [the architecture note](docs/ARCHITECTURE.md), [the protocol specification](SPEC.md), the [wearable profile](docs/WEARABLE_PROFILE.md), and [community testing](docs/COMMUNITY_PLAYTESTING.md). Aggregate results can use the [playtest report template](docs/PLAYTEST_REPORT_TEMPLATE.md).
+See [the architecture note](docs/ARCHITECTURE.md), [the protocol specification](SPEC.md), the [wearable profile](docs/WEARABLE_PROFILE.md), and [community testing](docs/COMMUNITY_PLAYTESTING.md). Aggregate results can use the [playtest report template](docs/PLAYTEST_REPORT_TEMPLATE.md). The [roadmap](ROADMAP.md) and [engine extraction plan](docs/ENGINE_EXTRACTION.md) describe the broader open-source engine direction.
 
 ## License
 
