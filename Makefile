@@ -7,8 +7,9 @@ BUILD_DIR := build
 LIB := $(BUILD_DIR)/libsensory.a
 OBJ := $(BUILD_DIR)/sensory.o
 TEST := $(BUILD_DIR)/test_conformance
+EXAMPLE := $(BUILD_DIR)/actor_event
 
-.PHONY: all test clean
+.PHONY: all test example clean
 
 all: $(LIB)
 
@@ -24,8 +25,14 @@ $(LIB): $(OBJ)
 $(TEST): tests/test_conformance.c $(LIB) include/sensory.h
 	$(CC) $(CPPFLAGS) $(CFLAGS) tests/test_conformance.c $(LIB) -o $@
 
+$(EXAMPLE): examples/actor_event.c $(LIB) include/sensory.h
+	$(CC) $(CPPFLAGS) $(CFLAGS) examples/actor_event.c $(LIB) -o $@
+
 test: $(TEST)
 	./$(TEST)
+
+example: $(EXAMPLE)
+	./$(EXAMPLE)
 
 clean:
 	rm -rf $(BUILD_DIR)
