@@ -1,6 +1,10 @@
 /*
  * libsensory.h - turn game sound into things you can see.
  *
+ * Copyright (c) 2026 HereLiesRepo. Free for free games under PolyForm
+ * Noncommercial 1.0.0 (LICENSE.md); a game that makes money needs a paid
+ * commercial license (COMMERCIAL.md).
+ *
  * A single-file, drop-in C library for deaf and hard-of-hearing players.
  * The game tells libsensory about the sounds it plays (where they are, how
  * loud, what kind) and every frame libsensory hands back:
