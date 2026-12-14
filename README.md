@@ -100,4 +100,9 @@ allocator by defining `LS_REALLOC` and `LS_FREE` before the implementation.
 
 ## License
 
-Not chosen yet.
+Free for free games, paid for games that make money.
+
+- Free games, game jams, students, research and charities: use it at no cost under [PolyForm Noncommercial 1.0.0](LICENSE.md).
+- A game that makes money in any way needs a paid commercial license. See [COMMERCIAL.md](COMMERCIAL.md).
+
+Donations are welcome too.
